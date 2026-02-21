@@ -1,0 +1,13 @@
+{
+  "itemGroup.kmpminecraft": "Example Mod Tab",
+  "block.kmpminecraft.example_block": "Example Block",
+  "item.kmpminecraft.example_item": "Example Item",
+
+  "kmpminecraft.configuration.title": "kmp-minecraft Configs",
+  "kmpminecraft.configuration.section.kmpminecraft.common.toml": "kmp-minecraft Configs",
+  "kmpminecraft.configuration.section.kmpminecraft.common.toml.title": "kmp-minecraft Configs",
+  "kmpminecraft.configuration.items": "Item List",
+  "kmpminecraft.configuration.logDirtBlock": "Log Dirt Block",
+  "kmpminecraft.configuration.magicNumberIntroduction": "Magic Number Text",
+  "kmpminecraft.configuration.magicNumber": "Magic Number"
+}
